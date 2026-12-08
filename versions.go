@@ -6,13 +6,13 @@ const (
 	// renovate: github.com/golangci/golangci-lint/v2
 	verGolangCILint = "v2.15.0"
 	// renovate: github.com/wasilibs/go-prettier/v3
-	verGoPrettier = "v3.9.7"
+	verGoPrettier = "v3.10.2"
 	// renovate: github.com/wasilibs/go-rumdl
 	verGoRumdl = "v0.2.50"
 	// renovate: github.com/wasilibs/go-ryl
 	verGoRyl = "v0.21.0"
 	// renovate: github.com/wasilibs/go-shellcheck
-	verGoShellcheck = "v0.11.1"
+	verGoShellcheck = "v0.12.0"
 	// renovate: github.com/wasilibs/go-tombi
 	verGoTombi = "v1.1.6"
 	// renovate: gotest.tools/gotestsum
