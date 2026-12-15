@@ -4,13 +4,13 @@ const (
 	// renovate: github.com/rhysd/actionlint
 	verActionlint = "v1.7.12"
 	// renovate: github.com/golangci/golangci-lint/v2
-	verGolangCILint = "v2.15.0"
+	verGolangCILint = "v2.16.0"
 	// renovate: github.com/wasilibs/go-prettier/v3
-	verGoPrettier = "v3.10.2"
+	verGoPrettier = "v3.10.3"
 	// renovate: github.com/wasilibs/go-rumdl
 	verGoRumdl = "v0.2.50"
 	// renovate: github.com/wasilibs/go-ryl
-	verGoRyl = "v0.21.0"
+	verGoRyl = "v0.30.1"
 	// renovate: github.com/wasilibs/go-shellcheck
 	verGoShellcheck = "v0.12.0"
 	// renovate: github.com/wasilibs/go-tombi
