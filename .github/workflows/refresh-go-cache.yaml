@@ -18,13 +18,13 @@ jobs:
       fail-fast: false
       matrix:
         os:
-          - macos-15
-          - ubuntu-24.04
+          - macos-26
+          - ubuntu-26.04
           - windows-2025
         go:
           - ""
         include:
-          - os: ubuntu-24.04
+          - os: ubuntu-26.04
             go: stable
     uses: ./.github/workflows/export-refresh-go-cache.yaml
     with:
