@@ -29,11 +29,27 @@
       "depNameTemplate": "go",
       "depTypeTemplate": "golang",
       "matchStrings": ["go (?<currentValue>[^\\s]+)"]
+    },
+    {
+      "customType": "regex",
+      "managerFilePatterns": ["/^\\.github/workflows/[^/]+\\.ya?ml$/"],
+      "datasourceTemplate": "github-runners",
+      "depTypeTemplate": "github-runner",
+      "matchStringsStrategy": "recursive",
+      "matchStrings": [
+        "\\n {6}matrix:(?:\\r?\\n {8}.*)+",
+        "\\n +os:(?:\\r?\\n +- .*)+|\\n +- os: .*",
+        "- (?:os: )?(?<depName>ubuntu|macos|windows)-(?<currentValue>\\d+(?:\\.\\d+)?)(?:\\s|$)"
+      ]
     }
   ],
   "packageRules": [
     {
       "matchManagers": ["github-actions"],
+      "groupName": "GitHub Actions"
+    },
+    {
+      "matchDatasources": ["github-runners"],
       "groupName": "GitHub Actions"
     },
     {
