@@ -14,7 +14,7 @@ const (
 	// renovate: github.com/wasilibs/go-shellcheck
 	verGoShellcheck = "v0.12.0"
 	// renovate: github.com/wasilibs/go-tombi
-	verGoTombi = "v1.1.6"
+	verGoTombi = "v1.12.1"
 	// renovate: gotest.tools/gotestsum
 	verGoTestsum = "v1.13.0"
 	// renovate: github.com/suzuki-shunsuke/pinact/v3
