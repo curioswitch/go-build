@@ -27,7 +27,6 @@ runs:
       with:
         path: |-
           ${{ steps.goenv.outputs.go_modcache }}
-          ${{ steps.goenv.outputs.go_cache }}
         key: gomod-${{ runner.os }}-${{ steps.goenv.outputs.go_version }}-${{ hashFiles('**/go.mod', '**/versions.go') }}
         restore-keys: |-
           gomod-${{ runner.os }}-${{ steps.goenv.outputs.go_version }}-
