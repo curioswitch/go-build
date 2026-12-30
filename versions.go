@@ -8,13 +8,13 @@ const (
 	// renovate: github.com/wasilibs/go-prettier/v3
 	verGoPrettier = "v3.10.3"
 	// renovate: github.com/wasilibs/go-rumdl
-	verGoRumdl = "v0.4.3"
+	verGoRumdl = "v0.4.4"
 	// renovate: github.com/wasilibs/go-ryl
 	verGoRyl = "v0.30.2"
 	// renovate: github.com/wasilibs/go-shellcheck
 	verGoShellcheck = "v0.12.0"
 	// renovate: github.com/wasilibs/go-tombi
-	verGoTombi = "v1.12.1"
+	verGoTombi = "v1.12.2"
 	// renovate: gotest.tools/gotestsum
 	verGoTestsum = "v1.13.0"
 	// renovate: github.com/suzuki-shunsuke/pinact/v3
